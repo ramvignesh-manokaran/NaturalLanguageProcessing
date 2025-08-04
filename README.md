@@ -1,2 +1,2 @@
 # NaturalLanguageProcessing
-NLP using NLTK, SKLearn
+NLP using NLTK, SKLearn, Gensim (Word2Vec)
